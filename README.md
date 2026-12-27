@@ -30,6 +30,7 @@ A curated list of tools and resources to help startups thrive!
 | Canva | A graphic design tool for creating stunning visuals. | [Visit Canva](https://www.canva.com/) |
 | Google Analytics | A web analytics tool to track website traffic. | [Visit Google Analytics](https://analytics.google.com/) |
 | Hootsuite | A social media management platform. | [Visit Hootsuite](https://hootsuite.com/) |
+| Sofia | Draft and schedule social posts from photos sent via WhatsApp. | [Visit Sofia](https://www.sofia-post.com/en) |
 
 ## Customer Relationship Management (CRM)
 
